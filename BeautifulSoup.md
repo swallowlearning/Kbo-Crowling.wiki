@@ -19,6 +19,7 @@
 
 2) 보통은 replace를 많이 쓴다.
 사용법: replace(바뀌게 될 문자열, 바꿀 문자열)
+
 ex) dataStr에 들어있는 <span>이라는 문자열을 ''(공백)으로 치환해라
 
 `dataStr =  dataStr('<span>','')`
