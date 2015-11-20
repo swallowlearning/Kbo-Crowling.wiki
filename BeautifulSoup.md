@@ -29,8 +29,8 @@ ex) dataStr에 들어있는 <span>이라는 문자열을 ''(공백)으로 치환
 
 ### 3. 파일 저장 방법
 
-outFile1 = open('경로/파일명.txt', 'w')
+`outFile1 = open('경로/파일명.txt', 'w')`
 
-outFile1.write(저장할 변수)
+`outFile1.write(저장할 변수)`
 
-outFile1.close()
+`outFile1.close()`
