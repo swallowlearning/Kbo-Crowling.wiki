@@ -17,11 +17,4 @@
 `dataStr = str(data) #문자열로 변환`
 
 2) 파이썬 문자열 슬라이싱
-
-`>>> a = "20010331Rainy"`
-`>>> date = a[:8]`
-`>>> weather = a[8:]`
-`>>> date`
-`'20010331'`
-`>>> weather`
-`'Rainy'`
+[링크 참조](https://wikidocs.net/13)
