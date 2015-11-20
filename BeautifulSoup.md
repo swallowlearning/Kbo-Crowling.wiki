@@ -17,5 +17,11 @@
 
 `dataStr = str(data) #문자열로 변환`
 
-2) 파이썬 문자열 컨트롤 방법
+2) 보통은 replace를 많이 쓴다.
+사용법: replace(바뀌게 될 문자열, 바꿀 문자열)
+ex) dataStr에 들어있는 <span>이라는 문자열을 ''(공백)으로 치환해라
+
+`dataStr =  dataStr('<span>','')`
+
+3) 파이썬 문자열 컨트롤 방법
 [해당 링크 참조](https://wikidocs.net/13)
